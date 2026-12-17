@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "پرواز",
+      "hasCanvas": true,
+      "bodyTextLen": 192,
+      "bodyTextHash": "83b750dca46f1332c0a389464211b8f86ea546d129cba5973eada4af70940151",
+      "bodyTextPrefix": "بهترین ۰ متر بازی موبایل پرواز هواپیما خودش جلو می‌رود. صفحه را ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "پرواز",
+      "hasCanvas": true,
+      "bodyTextLen": 129,
+      "bodyTextHash": "3486ccda75f23c009240a49e1bd9cb69392c69da2178251fa84352c84f937829",
+      "bodyTextPrefix": "بهترین ۰ متر بازی موبایل پرواز هواپیما خودش جلو می‌رود. صفحه را ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
