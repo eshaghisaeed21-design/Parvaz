@@ -1,0 +1,10 @@
+{
+  "appId": "app.parvaz.flight",
+  "appName": "پرواز",
+  "webDir": "dist-mobile",
+  "backgroundColor": "#e4eef6",
+  "android": {
+    "backgroundColor": "#e4eef6",
+    "allowMixedContent": false
+  }
+}
